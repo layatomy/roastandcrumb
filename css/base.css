@@ -1,0 +1,26 @@
+/* Shared: colours, buttons, layout, footer */
+:root{--ink:#1C1917;--amber:#D97706;--orange:#EA580C;--cream:#FFF7ED;--line:#E7E5E4;--serif:"Iowan Old Style",Palatino,Georgia,serif}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:hidden}
+body{min-height:100vh;min-height:100dvh;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--cream);background:radial-gradient(ellipse at 15% 0,#7c3f1d 0,transparent 55%),radial-gradient(ellipse at 90% 40%,#4a2412 0,transparent 50%),#1f120c fixed}
+.wrap{width:min(1440px,100% - 32px);margin:auto}
+h2{font:700 1.7rem var(--serif);margin:12px 0;padding-top:12px}
+h2:focus{outline:none}
+:focus-visible{outline:3px solid #FB923C!important;outline-offset:3px}
+button,input,select{font:inherit}
+button{border:2px solid transparent;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;transition:transform .15s,background .15s}
+button:hover:not(:disabled){transform:translateY(-1px)}
+button:disabled{opacity:.4;cursor:default}
+.primary{background:var(--orange);color:#fff;border-color:var(--orange)}
+.primary:hover{background:#C2410C}
+.ghost{background:#fff;color:var(--ink);border-color:var(--amber)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.view{animation:in .35s both}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+footer{padding:28px 0;font-size:.8rem;color:#D6C3B0}
+footer a{color:inherit;margin-right:10px}
+@keyframes in{from{opacity:0;transform:translateY(14px) scale(.98)}}
+@media (prefers-reduced-motion:reduce){*,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
+body{display:flex;flex-direction:column}
+main{flex:1 0 auto}

@@ -1,0 +1,17 @@
+/* Hero: background photos and shop name */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:#2a170e}
+.slide{position:absolute;inset:0;background:center/cover;opacity:0;transition:opacity 1.2s}
+.slide.show{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#160b06f2 0,#160b06b3 45%,#160b0626 100%)}
+.hero .wrap{position:relative;z-index:1}
+.brand{font:400 clamp(4rem,13vw,11rem)/1.02 Anton,"Arial Narrow",Impact,sans-serif;text-transform:uppercase;color:#EADBC8;margin:0;max-width:6ch}
+.hero p{max-width:34ch;font-size:1.15rem;margin:20px 0}
+.hero .row .ghost{background:#EADBC8;border-color:#EADBC8}
+.caption{position:absolute;right:16px;bottom:14px;z-index:1;display:flex;gap:10px;align-items:center}
+.slide{filter:saturate(1.25) contrast(1.08)}
+.slide.show{animation:zoom 9s ease-out both}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+@media (prefers-reduced-motion:reduce){.slide.show{animation:none}}
+.slide{left:36%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.hero::after{background:linear-gradient(90deg,#160b06d9 0,#160b0666 45%,#160b0600 100%)}
+@media (max-width:800px){.slide{left:0;-webkit-mask-image:none;mask-image:none}.hero::after{background:#160b0699}}

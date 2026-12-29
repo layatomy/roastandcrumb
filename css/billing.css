@@ -1,0 +1,12 @@
+/* Bill heading and print layout */
+.head{text-align:center}
+.head h3{font:700 2rem var(--serif);margin:0}
+@media print{
+  body{background:#fff;color:#000;min-height:0}
+  .actions,.bar,footer,#bill>h2{display:none!important}
+  .wrap{width:100%}
+  .view{animation:none}
+  .sheet{max-width:none;padding:0;overflow:visible}
+  tr{break-inside:avoid}
+}
+@media print{body{display:block}}
