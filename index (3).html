@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roast & Crumb | Coffee & cookie house</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="view" id="menu" aria-labelledby="h-menu">
+    <div class="hero">
+      <div class="wrap">
+        <h1 class="brand">Roast &amp; Crumb</h1>
+        <p>Fresh-brewed coffee and baked cookies. Pick your cup, add something sweet.</p>
+        <div class="row">
+          <button class="primary" id="order">Order now</button>
+          <button class="ghost" id="pause" aria-pressed="false">Pause photos</button>
+        </div>
+      </div>
+      <div class="caption"><span id="slideName"></span></div>
+    </div>
+    <div class="wrap">
+    <h2 id="h-menu" tabindex="-1">Menu</h2>
+    <div class="tools">
+      <label>Search the menu<input type="search" id="search" placeholder="Try mocha, cookie or caramel"></label>
+      <label>Sort by<select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p id="none" hidden>No items match. Try a shorter search.</p>
+    <div class="bar">
+      <strong id="summary"></strong>
+      <button class="primary" id="submit">Submit order</button>
+      <div id="error" aria-live="polite"></div>
+    </div>
+    </div>
+  </section>
+  <section class="view wrap" id="preview" aria-labelledby="h-preview" hidden>
+    <h2 id="h-preview" tabindex="-1">Order preview</h2>
+    <div class="sheet" id="previewBody"></div>
+    <div class="actions">
+      <button class="ghost" data-go="menu">Back to menu</button>
+      <button class="primary" id="proceed">Proceed to bill</button>
+    </div>
+  </section>
+  <section class="view wrap" id="bill" aria-labelledby="h-bill" hidden>
+    <h2 id="h-bill" tabindex="-1">Your bill</h2>
+    <div class="sheet" id="billBody"></div>
+    <div class="actions">
+      <button class="ghost" data-go="menu">Back to menu</button>
+      <button class="ghost" id="print">Print / Save PDF</button>
+      <button class="primary" id="download">Download bill</button>
+      <button class="ghost" id="reset">Start new order</button>
+    </div>
+  </section>
+</main>
+<footer class="wrap" id="credits"></footer>
+<div class="sr" id="live" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
